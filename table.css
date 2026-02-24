@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background-color: cadetblue;
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+table {
+  border-collapse: collapse;
+  width: 900px;
+  text-align: center;
+  box-shadow: 8px 10px 24px 0px rgba(138, 14, 14, 0.75);
+  -webkit-box-shadow: 8px 10px 24px 0px rgba(138, 14, 14, 0.75);
+  -moz-box-shadow: 8px 10px 24px 0px rgba(138, 14, 14, 0.75);
+}
+
+tr {
+  border: 1px solid green;
+  background-color: #e4d694;
+}
+
+td,
+th {
+  padding: 10px;
+}
+
+th {
+  background-color: #530082;
+  color: white;
+}
+
+tr:hover {
+  background-color: rgb(17, 71, 147);
+  color: white;
+  transition: 0.2s ease;
+}
